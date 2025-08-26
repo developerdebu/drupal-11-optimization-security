@@ -1,0 +1,53 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore DDEV config (local environment only)
+.ddev/
+
+# Ignore vendor and contrib modules/libraries
+/vendor/
+/web/core/
+/web/modules/contrib/
+/web/themes/contrib/
+/web/libraries/
+
+# Ignore Composer lock if multiple developers use different PHP versions
+# Uncomment if you don't want lock file committed
+# composer.lock
+
+# Ignore private files and settings
+/web/sites/*/files/*
+!/web/sites/*/files/.gitkeep
+/web/sites/*/settings*.php
+/web/sites/*/services*.yml
+
+# Ignore config sync (optional, if using external config repo)
+# /config/sync/*
+
+# Ignore cache, logs, and tmp
+/web/sites/*/files/php/*
+/web/sites/*/files/styles/*
+/web/sites/*/files/js/*
+/web/sites/*/files/css/*
+/web/sites/*/files/tmp/*
+/web/sites/*/files/composer/*
+/web/sites/*/files/translations/*
+
+# Ignore IDE/editor files
+*.idea/
+*.vscode/
+*.swp
+*.swo
+*.bak
+
+# Ignore node/npm (if ReactJS build inside project)
+node_modules/
+npm-debug.log
+yarn-error.log
+/dist/
+build/
+
+# Ignore test coverage
+coverage/
+.phpunit.result.cache
