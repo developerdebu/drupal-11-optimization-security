@@ -1,0 +1,4 @@
+services:
+  my_custom_module.user_service:
+    class: Drupal\my_custom_module\Service\UserService
+    arguments: ['@database']

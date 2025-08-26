@@ -1,0 +1,9 @@
+name: My Custom Module
+type: module
+description: 'Custom module with forms, APIs, Solr, Redis, and GraphQL.'
+core_version_requirement: ^10 || ^11
+package: Custom
+dependencies:
+  - drupal:rest
+  - drupal:graphql
+  - drupal:serialization

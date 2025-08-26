@@ -1,0 +1,15 @@
+my_custom_module.form:
+  path: '/custom/form'
+  defaults:
+    _form: '\Drupal\my_custom_module\Form\CustomForm'
+    _title: 'Custom Form'
+  requirements:
+    _permission: 'access content'
+
+my_custom_module.user_api:
+  path: '/api/users'
+  defaults:
+    _controller: '\Drupal\my_custom_module\Controller\UserController::getUsers'
+    _format: 'json'
+  requirements:
+    _permission: 'access content'
